@@ -6,7 +6,7 @@ Advanced threat detection system with MITRE ATT&CK mapping, multi-format log sup
 ![Python](https://img.shields.io/badge/python-3.8+-green)
 ![License](https://img.shields.io/badge/license-GPL-orange)
 
-## 🚀 Features
+##  Features
 
 ### Multi-Format Log Support
 - **EVTX** - Windows Event Logs (native format)
@@ -82,7 +82,7 @@ pip install -r requirements.txt
 
 Ensure `behavior_model.pkl` is present in the project root (required for ML anomaly detection).
 
-## 🎯 Quick Start
+##  Quick Start
 
 ### 1. Start the Application
 
@@ -239,7 +239,7 @@ DSCI_hackathon-main/
 - Event ID 12, 13 - Registry Modification
 - Event ID 22 - DNS Query
 
-## 🛡️ MITRE ATT&CK Coverage
+##  MITRE ATT&CK Coverage
 
 Detects techniques across multiple tactics:
 - **Initial Access** - T1078 (Valid Accounts)
@@ -252,7 +252,7 @@ Detects techniques across multiple tactics:
 - **Collection** - T1005 (Local Data)
 - **Command & Control** - T1071 (Application Layer Protocol)
 
-## 🔬 Advanced Features
+##  Advanced Features
 
 ### Custom Attack Patterns
 
@@ -273,7 +273,7 @@ Future versions will support:
 - JSON export for SIEM integration
 - CSV export for analysis
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### ImportError: python-evtx
 
@@ -292,28 +292,23 @@ pip install python-evtx
 - Ensure `behavior_model.pkl` is in project root
 - Model is optional; attack detection will still work
 
-## 🤝 Contributing
 
-Built for DSCI Hackathon. Contributions welcome:
-1. Fork the repository
-2. Create feature branch
-3. Submit pull request
 
-## 📄 License
+##  License
 
 GNU General Public License v3.0
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - **EVTX-ATTACK-SAMPLES** by [@sbousseaden](https://github.com/sbousseaden) - Attack scenario samples
 - **MITRE ATT&CK** - Framework for adversary tactics and techniques
 - **vis-timeline** - Timeline visualization library
 - **Bootstrap** - UI framework
 
-## 📞 Support
+##  Support
 
 For issues or questions, please create an issue in the repository.
 
 ---
 
-**Built with ❤️ for digital forensics and threat hunting**
+**Built with  for digital forensics and threat hunting**
